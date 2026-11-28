@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # citability-lint
 
@@ -22,6 +22,8 @@ nenhum.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -156,6 +158,24 @@ As heurísticas vêm de um script de auditoria interno usado desde 2026 no
 processo editorial de [lucasferrazseo.com](https://lucasferrazseo.com),
 generalizado aqui para uso público, sem nenhuma regra específica de site
 ou CMS.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é citação por IA?](https://lucasferrazseo.com/glossario/citacao-por-ia/) (verbete do glossário da Lucas Ferraz SEO): quando a IA usa uma página como fonte da resposta, a diferença para menção e como medir.
+- [Chunking de conteúdo para IA sem fatiar o texto](https://lucasferraz.com/blog/passagem-citavel-e-chunking/) (artigo no lucasferraz.com): por que a passagem que se sustenta sozinha importa mais do que fatiar o texto para a IA.
+- [Como o ChatGPT escolhe fontes segundo a OpenAI](https://lucasferraz.com/blog/como-o-chatgpt-escolhe-fontes/) (artigo no lucasferraz.com): o que a OpenAI documenta sobre reescrita de consulta, provedores de busca e OAI-SearchBot, e o que ainda é inferência.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint): CLI que confere se o primeiro parágrafo de cada seção se sustenta sozinho quando uma IA o extrai.
+- [ai-prose-patterns-pt](https://github.com/LucasFerrazSEO/ai-prose-patterns-pt): CLI que aponta seis construções estruturais comuns em texto em português gerado por máquina.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI que confere a hierarquia de headings: H1 único, sem nível pulado, sem heading vazio.
+- [geo-lint-action](https://github.com/LucasFerrazSEO/geo-lint-action): GitHub Action que roda verificações de GEO de código aberto nos pull requests.
+- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI que registra rodadas de citação em IA e calcula o share of voice por marca.
 
 ## Como contribuir
 

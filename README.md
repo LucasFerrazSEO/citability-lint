@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # citability-lint
 
@@ -24,6 +24,8 @@ Portuguese, and the tool prints its report in Brazilian Portuguese.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -162,6 +164,24 @@ The heuristics come from an internal audit script used since 2026 in the
 editorial process of [lucasferrazseo.com](https://lucasferrazseo.com),
 generalized here for public use, with no site-specific or CMS-specific
 rules.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é citação por IA?](https://lucasferrazseo.com/glossario/citacao-por-ia/) (glossary entry, Lucas Ferraz SEO): when AI uses a page as the source of its answer, how it differs from a mention and how to measure it.
+- [Chunking de conteúdo para IA sem fatiar o texto](https://lucasferraz.com/blog/passagem-citavel-e-chunking/) (article on lucasferraz.com): why a passage that stands on its own matters more than chopping the text into pieces for AI.
+- [Como o ChatGPT escolhe fontes segundo a OpenAI](https://lucasferraz.com/blog/como-o-chatgpt-escolhe-fontes/) (article on lucasferraz.com): what OpenAI documents about query rewriting, search providers and OAI-SearchBot, and what is still inference.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint): CLI that checks whether the first paragraph of each section stands on its own when an AI extracts it.
+- [ai-prose-patterns-pt](https://github.com/LucasFerrazSEO/ai-prose-patterns-pt): CLI that flags six structural constructions common in machine-generated Brazilian Portuguese prose.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI that checks heading hierarchy: single H1, no skipped levels, empty headings.
+- [geo-lint-action](https://github.com/LucasFerrazSEO/geo-lint-action): GitHub Action that runs open source GEO checks on pull requests.
+- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI that logs AI citation rounds and calculates share of voice per brand.
 
 ## Contributing
 
