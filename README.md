@@ -32,7 +32,7 @@ Portuguese, and the tool prints its report in Brazilian Portuguese.
 | Related surfaces | Google AI Mode, AI Overviews, Gemini, Perplexity, ChatGPT, Claude |
 | Limitations | The filler-phrase and pronoun heuristics cover Brazilian Portuguese only, and false positives happen |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
