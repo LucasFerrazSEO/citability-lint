@@ -18,8 +18,28 @@ Las heurísticas de frases de relleno y de pronombres vagos son específicas
 del portugués de Brasil, y la herramienta imprime su informe en portugués
 de Brasil.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Linter de citabilidad para búsqueda con IA en línea de comandos |
+| Para quién es | Editores y redactores de contenido en portugués de Brasil y equipos que bloquean la publicación en CI/CD |
+| Problema que resuelve | Los buscadores con IA extraen un fragmento, no la página entera, así que un párrafo que depende del contexto o suelta un número sin fuente tiene menos probabilidad de ser citado |
+| Qué verifica | Longitud del párrafo (40 a 170 palabras por defecto), pronombre vago al inicio, dato numérico sin fuente en el mismo párrafo, muletillas y clichés de IA, contracciones coloquiales (opcional) |
+| Entrada | Archivo `.html`, `.md` o `.txt` |
+| Salida | Informe en la terminal, código de salida 1 ante cualquier advertencia con `--strict` |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente, ningún texto se envía a un servidor |
+| Idioma del informe | Portugués de Brasil |
+| Superficies relacionadas | Google AI Mode, AI Overviews, Gemini, Perplexity, ChatGPT, Claude |
+| Limitaciones | Las heurísticas de muletillas y pronombres solo cubren portugués de Brasil, y hay falsos positivos |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)

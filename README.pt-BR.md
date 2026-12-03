@@ -14,8 +14,28 @@ nenhum.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Linter de citabilidade para busca com IA em linha de comando |
+| Para quem é | Editores e redatores de conteúdo em português do Brasil e equipes que barram a publicação no CI/CD |
+| Problema que resolve | Os buscadores com IA extraem um trecho, não a página inteira, então parágrafo que depende de contexto ou solta número sem fonte tem menos chance de ser citado |
+| O que verifica | Tamanho do parágrafo (40 a 170 palavras por padrão), pronome vago na abertura, dado numérico sem fonte no mesmo parágrafo, muletas e clichês de IA, contrações coloquiais (opcional) |
+| Entrada | Arquivo `.html`, `.md` ou `.txt` |
+| Saída | Relatório no terminal, código de saída 1 com qualquer aviso no modo `--strict` |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Localmente, nenhum texto enviado a servidor |
+| Idioma do relatório | Português do Brasil |
+| Superfícies relacionadas | Google AI Mode, AI Overviews, Gemini, Perplexity, ChatGPT, Claude |
+| Limitações | As heurísticas de muletas e de pronomes cobrem só o português do Brasil, e falsos positivos acontecem |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)

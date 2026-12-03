@@ -16,8 +16,28 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 The filler-phrase and vague-pronoun heuristics are specific to Brazilian
 Portuguese, and the tool prints its report in Brazilian Portuguese.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line citability linter for AI search |
+| Who it is for | Editors and writers of Brazilian Portuguese content and teams that block publishing in CI/CD |
+| Problem it solves | AI search engines extract a passage, not the whole page, so a paragraph that depends on context or drops an unsourced number is less likely to be cited |
+| What it checks | Paragraph length (40 to 170 words by default), vague pronoun at the start, numeric data without a source in the same paragraph, filler phrases and AI clichés, colloquial contractions (optional) |
+| Input | `.html`, `.md` or `.txt` file |
+| Output | Terminal report, exit code 1 on any warning with `--strict` |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally, no text sent to any server |
+| Report language | Brazilian Portuguese |
+| Related surfaces | Google AI Mode, AI Overviews, Gemini, Perplexity, ChatGPT, Claude |
+| Limitations | The filler-phrase and pronoun heuristics cover Brazilian Portuguese only, and false positives happen |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
