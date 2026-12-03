@@ -11,6 +11,8 @@ that open with a vague pronoun, numeric data without a source in the same
 paragraph, and phrases typical of unedited AI-generated text. It runs
 entirely on your machine, and no text is sent to any server.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The filler-phrase and vague-pronoun heuristics are specific to Brazilian
 Portuguese, and the tool prints its report in Brazilian Portuguese.
 

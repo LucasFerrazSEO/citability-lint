@@ -12,6 +12,8 @@ parágrafo e clichês típicos de texto gerado por IA sem revisão. Roda
 inteiramente na sua máquina, e nenhum texto é enviado para servidor
 nenhum.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

@@ -12,6 +12,8 @@ numéricos sin fuente en el mismo párrafo y frases típicas de texto generado
 por IA sin editar. Se ejecuta por completo en tu máquina y ningún texto se
 envía a ningún servidor.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 Las heurísticas de frases de relleno y de pronombres vagos son específicas
 del portugués de Brasil, y la herramienta imprime su informe en portugués
 de Brasil.
